@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Thư mục build tạm
+_site/
+tmp/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Python (script phụ nếu có)
+__pycache__/
+
+# Lưu ý: thư mục model/ KHÔNG bị ignore — model do tools/train.js
+# sinh ra và được GitHub Actions tự commit lại vào repo.
