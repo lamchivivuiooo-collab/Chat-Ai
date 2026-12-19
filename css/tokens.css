@@ -1,0 +1,61 @@
+/* ============================================================
+   DESIGN TOKENS - cảm hứng tối giản từ Claude (không sao chép thương hiệu)
+   Bảng màu ấm, dịu, ít màu sắc; sáng/tối qua data-theme.
+   ============================================================ */
+:root {
+  /* Light */
+  --bg: #faf9f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f0eee6;
+  --bg-hover: #eceae1;
+  --border: #e5e2d9;
+  --border-strong: #d6d2c6;
+  --text: #1f1e1d;
+  --text-secondary: #5e5c57;
+  --text-muted: #8d8a82;
+  --accent: #c96442;
+  --accent-hover: #b3533a;
+  --accent-soft: rgba(201, 100, 66, 0.1);
+  --accent-soft-2: rgba(201, 100, 66, 0.16);
+  --ok: #4d8b64;
+  --ok-soft: rgba(77, 139, 100, 0.12);
+  --warn: #a8742a;
+  --warn-soft: rgba(168, 116, 42, 0.12);
+  --danger: #b3402f;
+  --danger-soft: rgba(179, 64, 47, 0.1);
+  --user-bubble: #f0eee6;
+  --shadow-sm: 0 1px 2px rgba(30, 28, 25, 0.06);
+  --shadow-md: 0 4px 16px rgba(30, 28, 25, 0.08);
+  --shadow-lg: 0 12px 40px rgba(30, 28, 25, 0.14);
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --font: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --speed: 0.18s;
+}
+
+[data-theme='dark'] {
+  --bg: #262624;
+  --bg-surface: #30302e;
+  --bg-subtle: #35342f;
+  --bg-hover: #3d3c37;
+  --border: #3f3e39;
+  --border-strong: #4c4b45;
+  --text: #f5f4ef;
+  --text-secondary: #c2c0b8;
+  --text-muted: #94918a;
+  --accent: #d97757;
+  --accent-hover: #e08a6c;
+  --accent-soft: rgba(217, 119, 87, 0.14);
+  --accent-soft-2: rgba(217, 119, 87, 0.22);
+  --ok: #7fb593;
+  --ok-soft: rgba(127, 181, 147, 0.14);
+  --warn: #d3a35c;
+  --warn-soft: rgba(211, 163, 92, 0.14);
+  --danger: #e07a68;
+  --danger-soft: rgba(224, 122, 104, 0.12);
+  --user-bubble: #3a3934;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
