@@ -1,0 +1,12 @@
+{
+  "name": "vichat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ViChat — AI trò chuyện tiếng Việt chạy 100% trong trình duyệt (truy hồi TF-IDF + n-gram Kneser-Ney).",
+  "scripts": {
+    "train": "node tools/train.js",
+    "test": "node tests/run_tests.js"
+  },
+  "license": "MIT"
+}
